@@ -13,6 +13,11 @@ Local simplification: plaintext HTTP inside the Compose network.
 
 from __future__ import annotations
 
+import internal.net
+import internal.clients
+import internal.http_session
+import internal.transport
+import internal.session
 import asyncio
 import json
 import logging
@@ -30,6 +35,8 @@ from pydantic import BaseModel, Field
 
 from app import pricing
 
+import utils.transport
+import utils.session
 CORRELATION_HEADER = "X-Correlation-ID"
 
 
